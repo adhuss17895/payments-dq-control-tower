@@ -2,7 +2,7 @@
 
 A data-quality audit of **3,475,226 real NYC yellow taxi payment records** (January 2025, $89.01M charged), built with **dbt and DuckDB**.
 
-**[Live dashboard](https://adhuss17895.github.io/adhityaramesh-portfolio.github.io/projects/payments-dq-control-tower/dashboard/)** · [One-pager](docs/one-pager.md) · [90-second demo script](docs/demo-script.md)
+**[Case study](https://adhuss17895.github.io/adhityaramesh-portfolio.github.io/projects/payments-dq-control-tower/)** · **[Live dashboard](https://adhuss17895.github.io/adhityaramesh-portfolio.github.io/projects/payments-dq-control-tower/dashboard/)** · [One-pager](docs/one-pager.md) · [90-second demo script](docs/demo-script.md)
 
 ![Dashboard](assets/dashboard-desktop.png)
 
